@@ -61,20 +61,20 @@ const styles = `
     background: white;
     padding: 1rem;
     border-radius: 0.75rem;
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-    border: 2px solid;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: none;
   }
 
   .stat-card.total {
-    border-color: #1f2937;
+    border-color: transparent;
   }
 
   .stat-card.available {
-    border-color: #22d3ee;
+    border-color: transparent;
   }
 
   .stat-card.occupied {
-    border-color: #e11d48;
+    border-color: transparent;
   }
 
   .stat-label {
@@ -105,8 +105,8 @@ const styles = `
     background: white;
     padding: 1.5rem;
     border-radius: 0.75rem;
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-    border: 2px solid #1f2937;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: none;
     margin-bottom: 1.5rem;
   }
 
@@ -157,7 +157,7 @@ const styles = `
     height: 2.25rem;
     padding: 0.5rem 0.75rem;
     background: white;
-    border: 2px solid #d1d5db;
+    border: 1px solid #e5e7eb;
     border-radius: 0.375rem;
     font-size: 0.875rem;
     text-align: left;
@@ -165,16 +165,19 @@ const styles = `
     align-items: center;
     justify-content: space-between;
     cursor: pointer;
-    transition: border-color 0.2s;
+    transition: all 0.2s;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   }
 
   .select-button:hover {
     border-color: #3b82f6;
+    box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.08);
   }
 
   .select-button:focus {
     outline: none;
     border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
   }
 
   .select-button.placeholder {
@@ -201,9 +204,9 @@ const styles = `
     width: 100%;
     margin-top: 0.25rem;
     background: white;
-    border: 2px solid #d1d5db;
+    border: 1px solid #e5e7eb;
     border-radius: 0.375rem;
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
     max-height: 15rem;
     overflow-y: auto;
   }
@@ -234,11 +237,12 @@ const styles = `
     height: 2.25rem;
     padding: 0.5rem 0.75rem;
     background: white;
-    border: 2px solid #d1d5db;
+    border: 1px solid #e5e7eb;
     border-radius: 0.375rem;
     font-size: 0.875rem;
-    transition: border-color 0.2s;
+    transition: all 0.2s;
     font-family: inherit;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   }
 
   .input-field::placeholder {
@@ -247,11 +251,13 @@ const styles = `
 
   .input-field:hover {
     border-color: #3b82f6;
+    box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.08);
   }
 
   .input-field:focus {
     outline: none;
     border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
   }
 
   /* Selector de Hora Personalizado */
@@ -265,7 +271,7 @@ const styles = `
     height: 2.25rem;
     padding: 0.5rem 0.75rem 0.5rem 2.5rem;
     background: white;
-    border: 2px solid #d1d5db;
+    border: 1px solid #e5e7eb;
     border-radius: 0.375rem;
     font-size: 0.875rem;
     text-align: left;
@@ -275,15 +281,18 @@ const styles = `
     cursor: pointer;
     transition: all 0.2s;
     font-family: inherit;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   }
 
   .time-selector-button:hover {
     border-color: #3b82f6;
+    box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.08);
   }
 
   .time-selector-button:focus {
     outline: none;
     border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
   }
 
   .time-selector-button.placeholder {
@@ -310,9 +319,9 @@ const styles = `
     width: 100%;
     margin-top: 0.25rem;
     background: white;
-    border: 2px solid #d1d5db;
+    border: 1px solid #e5e7eb;
     border-radius: 0.75rem;
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
     overflow: hidden;
   }
 
@@ -362,6 +371,7 @@ const styles = `
     background: #f3f4f6;
     border-radius: 1rem;
     padding: 0.75rem;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
   }
 
   .slider-value {
@@ -417,18 +427,20 @@ const styles = `
 
   .quick-time-btn {
     padding: 0.5rem;
-    border: 1px solid #d1d5db;
+    border: 1px solid #e5e7eb;
     border-radius: 0.375rem;
     background: white;
     font-size: 0.75rem;
     cursor: pointer;
     transition: all 0.15s;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   }
 
   .quick-time-btn:hover {
     background: #3b82f6;
     color: white;
     border-color: #3b82f6;
+    box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);
   }
 
   .time-selector-footer {
@@ -453,28 +465,32 @@ const styles = `
   .time-footer-btn.primary {
     background: #3b82f6;
     color: white;
+    box-shadow: 0 2px 4px -1px rgba(59, 130, 246, 0.2);
   }
 
   .time-footer-btn.primary:hover {
     background: #2563eb;
+    box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);
   }
 
   .time-footer-btn.secondary {
     background: white;
     color: #374151;
-    border: 1px solid #d1d5db;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   }
 
   .time-footer-btn.secondary:hover {
     background: #f3f4f6;
+    box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.08);
   }
 
   /* Table */
   .table-card {
     background: white;
     border-radius: 0.75rem;
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-    border: 2px solid #1f2937;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: none;
     overflow: hidden;
   }
 
@@ -489,7 +505,7 @@ const styles = `
 
   .table-header {
     background: #f9fafb;
-    border-bottom: 2px solid #d1d5db;
+    border-bottom: 1px solid #e5e7eb;
   }
 
   .table-header th {
@@ -569,7 +585,7 @@ const styles = `
     position: relative;
     background: white;
     border-radius: 0.5rem;
-    border: 2px solid #1f2937;
+    border: none;
     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
     width: 100%;
     max-width: 32rem;
@@ -581,7 +597,7 @@ const styles = `
     position: sticky;
     top: 0;
     background: white;
-    border-bottom: 2px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
     padding: 1rem 1.5rem;
     display: flex;
     align-items: center;
@@ -671,11 +687,12 @@ const styles = `
 
   .alert-box {
     background: #cffafe;
-    border: 2px solid #22d3ee;
+    border: none;
     border-radius: 0.5rem;
     padding: 1rem;
     color: #164e63;
     margin-bottom: 1.5rem;
+    box-shadow: 0 2px 4px -1px rgba(34, 211, 238, 0.2);
   }
 
   .schedule-list {
@@ -692,7 +709,8 @@ const styles = `
     background: #f9fafb;
     padding: 0.75rem;
     border-radius: 0.5rem;
-    border: 1px solid #d1d5db;
+    border: none;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   }
 
   .schedule-day {
@@ -708,7 +726,8 @@ const styles = `
     background: #f9fafb;
     padding: 0.75rem;
     border-radius: 0.5rem;
-    border: 1px solid #d1d5db;
+    border: none;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
     color: #9ca3af;
     text-align: center;
   }
@@ -717,7 +736,7 @@ const styles = `
     position: sticky;
     bottom: 0;
     background: #f9fafb;
-    border-top: 2px solid #e5e7eb;
+    border-top: 1px solid #e5e7eb;
     padding: 1rem 1.5rem;
   }
 
@@ -731,11 +750,13 @@ const styles = `
     border-radius: 0.375rem;
     font-weight: 500;
     cursor: pointer;
-    transition: background-color 0.2s;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px -1px rgba(31, 41, 55, 0.2);
   }
 
   .footer-button:hover {
     background: #111827;
+    box-shadow: 0 4px 8px -2px rgba(31, 41, 55, 0.3);
   }
 
   .footer-button:focus {
@@ -1146,7 +1167,7 @@ export default function App() {
       <div className="app-container">
         <div className="content-wrapper">
           <div className="header">
-            <h1 className="title">Sistema de Gestión de Aulas</h1>
+            <h1 className="title">Gestión de Aulas</h1>
             <p className="subtitle">Consulta la disponibilidad de aulas</p>
           </div>
 
@@ -1278,4 +1299,4 @@ export default function App() {
       </div>
     </>
   );
-}
+}  
